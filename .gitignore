@@ -1,0 +1,11 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.idea/
+.vscode/
+android/local.properties
+lib/config/tmdb_config.dart
+
+# Android Studio / Kotlin generated cache
+android/.kotlin/
